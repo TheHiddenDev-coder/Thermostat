@@ -1,0 +1,16 @@
+temp = 8
+err_message = "Your thermostat may be broken, as it does not read a value. Please contact tech support" # Stores the error message in a variable for convenience
+
+# simple thermostat script
+if temp >= 40:
+    print("It's sweltering. Stay inside!")
+elif 40 > temp >= 30:
+    print("It's hot in here. Drink something")
+elif 30 > temp >= 20:
+    print("It's nice. Enjoy the weather")
+elif 20 > temp >= 5:
+    print("It's cold. Dress warmly when outside")
+elif temp < 5:
+    print("Don't exit the house unless necessary. it's freezing")
+else:
+    print(err_message)
